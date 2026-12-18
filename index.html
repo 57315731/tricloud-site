@@ -164,11 +164,19 @@ p{margin:0}a{color:inherit}
 .founders blockquote{margin:0;padding:clamp(22px,3vw,36px);background:var(--sun);color:var(--ink);border-radius:18px}
 .founders blockquote p{font:700 clamp(1.3rem,2.3vw,2rem)/1.2 var(--display);letter-spacing:-.015em}
 .founders blockquote footer{background:none;color:inherit;border:0;padding:0;margin-top:18px;font-weight:600;font-size:1rem}
+.founders .photos{display:flex;gap:16px;flex-wrap:wrap}
+.founders .photos figure{margin:0;width:min(46%,220px)}
+.founders .photos img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:18px;border:2px solid var(--ink);display:block}
+.founders .photos figcaption{margin-top:10px;font:700 1.15rem/1.2 var(--display)}
 .founders :focus-visible{outline-color:#fff}
 @media (max-width:820px){.founders .cols{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="founders wrap" id="founders">
   <h2 data-i="fo_h">Two founders. One vision. Multiple industries.</h2>
+  <div class="photos">
+    <figure><img src="founder-1.jpg" alt="Jessiana Escontrela" width="220" height="220"><figcaption>Jessiana Escontrela</figcaption></figure>
+    <figure><img src="founder-2.jpg" alt="Henry Zamarripa" width="220" height="220"><figcaption>Henry Zamarripa</figcaption></figure>
+  </div>
   <div>
     <p class="who">Henry Zamarripa &amp; Jessiana Escontrela</p>
     <p class="role" data-i="fo_role">Co-Founders, Tricloud Group</p>
@@ -304,7 +312,7 @@ document.getElementById("lang-en").onclick=()=>setLang("en");
 document.getElementById("lang-es").onclick=()=>setLang("es");
 try{if(localStorage.getItem("tricloud-lang")==="es")setLang("es")}catch(e){}
 document.querySelectorAll("[data-pick]").forEach(a=>a.addEventListener("click",()=>{
-  const s=document.getElementById("f-interest");s.value=a.dataset.pick}));
+  const s=document.getElementById("f-interest");s.value=a.dataset.pick;s.dispatchEvent(new Event("input",{bubbles:true}))}));
 document.getElementById("inquiry").addEventListener("submit",e=>{e.preventDefault();
   const ok=e.target.checkValidity();noteKey=ok?"preview":"missing";
   note.textContent=NOTE[lang][noteKey];note.hidden=false});
