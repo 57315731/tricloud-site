@@ -66,7 +66,7 @@ p{margin:0}a{color:inherit}
 <section class="hero wrap" id="top">
   <h1 data-i="h1">One vision.<br>Multiple industries.</h1>
   <div class="row">
-    <p class="lede" data-i="lede">Tricloud is a diversified holding company. Our businesses work in real estate, hospitality, media, marketing, video production and luxury entertainment.</p>
+    <p class="lede" data-i="lede">Tricloud is a diversified holding company. Our businesses work in real estate, hospitality, media, marketing, e-commerce, video production and luxury entertainment.</p>
     <div class="cta">
       <a class="btn" href="#portfolio" data-i="cta1">See our companies</a>
       <a class="btn ghost" href="#contact" data-i="cta2">Start a conversation</a>
@@ -85,6 +85,7 @@ p{margin:0}a{color:inherit}
 .band .btn:hover{background:var(--ink);border-color:var(--ink);color:#fff}
 .b-stays{background:var(--mint)}.b-video{background:var(--flame)}
 .b-media{background:var(--cobalt);color:#fff}.b-rosa{background:var(--rose);color:#fff}
+.b-ecom{background:var(--sun)}
 .b-monkey{background:var(--ink);color:var(--sun)}
 .b-media .btn:hover,.b-rosa .btn:hover,.b-monkey .btn:hover{background:#fff;border-color:#fff;color:var(--ink)}
 .b-media :focus-visible,.b-rosa :focus-visible,.b-monkey :focus-visible{outline-color:#fff}
@@ -114,6 +115,14 @@ p{margin:0}a{color:inherit}
       <p class="desc" data-i="d3">We help mid-sized and large brands grow faster with data-driven advertising and integrated media strategies.</p>
       <ul><li data-i="t3a">Marketing strategy</li><li data-i="t3b">Media buying</li><li data-i="t3c">Data-driven advertising</li></ul>
       <a class="btn" href="#contact" data-pick="media" data-i="b3">Talk about your brand's growth</a>
+    </div>
+  </section>
+  <section class="band wrap b-ecom">
+    <div><p class="kind" data-i="k6">E-commerce and consumer products</p><h2>Tricloud Ecom</h2></div>
+    <div>
+      <p class="desc" data-i="d6">We develop, launch and scale our own consumer brands, including Chuggies, and sell them through our Amazon and Shopify storefronts.</p>
+      <ul><li data-i="t6a">Proprietary brands</li><li data-i="t6b">Amazon and Shopify storefronts</li><li data-i="t6c">Data-driven retail</li></ul>
+      <a class="btn" href="#contact" data-pick="ecom" data-i="b6">Ask about Tricloud Ecom</a>
     </div>
   </section>
   <section class="band wrap b-rosa">
@@ -249,6 +258,7 @@ textarea{min-height:130px;resize:vertical}
         <option value="stays" data-i="o1">Property management (Tricloud Stays)</option>
         <option value="video" data-i="o2">Video production</option>
         <option value="media" data-i="o3">Marketing and media buying</option>
+        <option value="ecom" data-i="o7">E-commerce and consumer products (Tricloud Ecom)</option>
         <option value="rosa" data-i="o4">La Rosa Gastrobar</option>
         <option value="events" data-i="o5">Private events (Three Monkey)</option>
         <option value="partner" data-i="o6">Partnership or investment</option>
@@ -265,17 +275,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-bet
 </style>
 <footer><div class="wrap">
   <span>© 2026 Tricloud</span>
-  <span data-i="foot">Real estate, hospitality, media, marketing, video production and luxury entertainment</span>
+  <span data-i="foot">Real estate, hospitality, media, marketing, e-commerce, video production and luxury entertainment</span>
 </div></footer>
 
 <script>
 const ES={nav1:"Portafolio",nav2:"Nosotros",nav3:"Trabaja con nosotros",nav4:"Contacto",
 h1:"Una visión.<br>Múltiples industrias.",
-lede:"Tricloud es un holding diversificado. Nuestras empresas operan en bienes raíces, hospitalidad, medios, marketing, producción de video y entretenimiento de lujo.",
+lede:"Tricloud es un holding diversificado. Nuestras empresas operan en bienes raíces, hospitalidad, medios, marketing, comercio electrónico, producción de video y entretenimiento de lujo.",
 cta1:"Conoce nuestras empresas",cta2:"Inicia una conversación",
 k1:"Administración de propiedades",d1:"Administramos rentas de corto plazo y propiedades de hospitalidad, y trabajamos para maximizar el rendimiento de sus propietarios.",t1a:"Rentas de corto plazo",t1b:"Gestión hotelera",t1c:"Rendimiento para propietarios",b1:"Consulta sobre la gestión de tu propiedad",
 k2:"Producción creativa",d2:"Producimos contenido audiovisual de alta calidad: storytelling de marca y video comercial, del concepto al corte final.",t2a:"Contenido audiovisual",t2b:"Storytelling de marca",t2c:"Video comercial",b2:"Planea una producción",
 k3:"Consultoría de marketing y compra de medios",d3:"Ayudamos a marcas medianas y grandes a crecer más rápido con publicidad basada en datos y estrategias de medios integradas.",t3a:"Estrategia de marketing",t3b:"Compra de medios",t3c:"Publicidad basada en datos",b3:"Hablemos del crecimiento de tu marca",
+k6:"Comercio electrónico y productos de consumo",d6:"Desarrollamos, lanzamos y escalamos nuestras propias marcas de consumo, entre ellas Chuggies, y las vendemos en nuestras tiendas de Amazon y Shopify.",t6a:"Marcas propias",t6b:"Tiendas en Amazon y Shopify",t6c:"Retail basado en datos",b6:"Pregunta por Tricloud Ecom",
 k4:"Hospitalidad de alto nivel",d4:"Cocina internacional, cocteles de autor, entretenimiento en vivo y experiencias gastronómicas curadas, en Miracle Mile, Coral Gables.",t4a:"Cocina internacional",t4b:"Cocteles de autor",t4c:"Entretenimiento en vivo",b4:"Pregunta por La Rosa",
 k5:"Entretenimiento de lujo y producción de eventos",d5:"Producimos eventos privados exclusivos en residencias prestigiosas y propiedades de lujo.",t5a:"Eventos privados",t5b:"Propiedades de lujo",t5c:"Producción de eventos",b5:"Planea un evento privado",
 a_h:"Construimos empresas. Creamos experiencias.",a_p:"Impulsado por el emprendimiento, la innovación y la excelencia operativa, Tricloud aprovecha la experiencia colectiva de sus empresas para crear experiencias excepcionales, construir alianzas significativas y generar un crecimiento sostenible.",
@@ -294,8 +305,8 @@ w3h:"Anfitriones",w3p:"Eventos privados en residencias de lujo y noches en La Ro
 w4h:"Socios e inversionistas",w4p:"Construimos alianzas de largo plazo en cada industria en la que operamos.",w4b:"Asóciate con Tricloud",
 c_h:"Construyamos algo.",c_p:"Cuéntanos qué tienes en mente y te conectaremos con la empresa Tricloud indicada.",
 f1:"Nombre",f2:"Correo electrónico",f3:"Empresa",f4:"Me interesa",f5:"Mensaje",f6:"Enviar consulta",
-o0:"Consulta general",o1:"Administración de propiedades (Tricloud Stays)",o2:"Producción de video",o3:"Marketing y compra de medios",o4:"La Rosa Gastrobar",o5:"Eventos privados (Three Monkey)",o6:"Alianza o inversión",
-foot:"Bienes raíces, hospitalidad, medios, marketing, producción de video y entretenimiento de lujo"};
+o0:"Consulta general",o1:"Administración de propiedades (Tricloud Stays)",o2:"Producción de video",o3:"Marketing y compra de medios",o7:"Comercio electrónico y productos de consumo (Tricloud Ecom)",o4:"La Rosa Gastrobar",o5:"Eventos privados (Three Monkey)",o6:"Alianza o inversión",
+foot:"Bienes raíces, hospitalidad, medios, marketing, comercio electrónico, producción de video y entretenimiento de lujo"};
 const NOTE={en:{missing:"Add your name, a valid email and a message, then send again.",preview:"Our online form is not active yet, so your message was not sent. Please check back soon."},
 es:{missing:"Agrega tu nombre, un correo válido y un mensaje, y envía de nuevo.",preview:"Nuestro formulario en línea aún no está activo, así que tu mensaje no se envió. Vuelve pronto."}};
 const nodes=[...document.querySelectorAll("[data-i]")],EN={};
